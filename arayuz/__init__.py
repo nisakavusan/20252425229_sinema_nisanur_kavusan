@@ -1,0 +1,1 @@
+"""Grafik arayüz (Tkinter) paketi."""
